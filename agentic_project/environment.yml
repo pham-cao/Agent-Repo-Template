@@ -1,0 +1,51 @@
+# ============================================================
+# Conda Environment Configuration
+# ============================================================
+
+name: agentic-ai
+channels:
+  - defaults
+  - conda-forge
+
+dependencies:
+  # Core Python
+  - python=3.11
+  - pip
+
+  # Data & ML
+  - numpy
+  - pandas
+
+  # Pip-only packages
+  - pip:
+    # LLM & AI
+    - openai>=1.0.0
+    - anthropic>=0.7.0
+    - langchain>=0.1.0
+    - langchain-openai>=0.0.2
+
+    # Vector Store / Memory
+    - chromadb>=0.4.0
+
+    # Web & API
+    - httpx>=0.25.0
+    - fastapi>=0.104.0
+    - uvicorn>=0.24.0
+
+    # Configuration
+    - pyyaml>=6.0
+    - python-dotenv>=1.0.0
+
+    # Observability
+    - opentelemetry-api>=1.20.0
+    - opentelemetry-sdk>=1.20.0
+
+    # Testing
+    - pytest>=7.4.0
+    - pytest-cov>=4.1.0
+    - pytest-asyncio>=0.21.0
+
+    # Code Quality
+    - black>=23.0.0
+    - ruff>=0.1.0
+    - mypy>=1.7.0

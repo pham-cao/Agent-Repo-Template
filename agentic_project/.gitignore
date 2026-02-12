@@ -1,0 +1,56 @@
+# ============================================================
+# .gitignore - Agentic AI Project
+# ============================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# Data (keep structure, ignore content)
+data/datasets/*
+!data/datasets/.gitkeep
+data/memory/long_term/*
+!data/memory/long_term/.gitkeep
+data/memory/short_term/*
+!data/memory/short_term/.gitkeep
+data/tools/*
+!data/tools/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
